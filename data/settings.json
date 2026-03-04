@@ -1,0 +1,91 @@
+{
+  "app_name": "Project Timer",
+  "default_rate_eur_per_h": 55.0,
+  "categories": [
+    {
+      "id": "cat_livre_audio",
+      "name": "Livre audio",
+      "active": true
+    },
+    {
+      "id": "cat_montage_video",
+      "name": "Montage video",
+      "active": true
+    },
+    {
+      "id": "cat_dubbing_institutionnel",
+      "name": "Dubbing institutionnel",
+      "active": true
+    },
+    {
+      "id": "cat_sous_titrage",
+      "name": "Sous-titrage",
+      "active": true
+    }
+  ],
+  "stages": [
+    {
+      "id": "stg_format_script",
+      "category_id": "cat_livre_audio",
+      "name": "Format script",
+      "default_rate": 55.0,
+      "active": true
+    },
+    {
+      "id": "stg_translation",
+      "category_id": "cat_livre_audio",
+      "name": "Translation",
+      "default_rate": 55.0,
+      "active": true
+    },
+    {
+      "id": "stg_generation_mp3",
+      "category_id": "cat_livre_audio",
+      "name": "Generation MP3 (relecture et edition)",
+      "default_rate": 60.0,
+      "active": true
+    },
+    {
+      "id": "stg_pp_audio",
+      "category_id": "cat_livre_audio",
+      "name": "PP audio",
+      "default_rate": 55.0,
+      "active": true
+    },
+    {
+      "id": "stg_pao_illustration",
+      "category_id": "cat_livre_audio",
+      "name": "PAO illustration",
+      "default_rate": 55.0,
+      "active": true
+    },
+    {
+      "id": "stg_com_admin",
+      "category_id": "cat_livre_audio",
+      "name": "Com et administratif",
+      "default_rate": 55.0,
+      "active": true
+    }
+  ],
+  "integrations": {
+    "google_sheets": {
+      "enabled": false,
+      "auth_type": "service_account",
+      "client_email": "",
+      "private_key": "",
+      "project_template_id": "",
+      "global_template_id": "",
+      "target_spreadsheet_id": ""
+    }
+  },
+  "ui": {
+    "palette": {
+      "bg": "#352F59",
+      "panel": "#F0F0F2",
+      "btn": "#9E99BF",
+      "accent1": "#BFBDF2",
+      "accent2": "#DDDCF2"
+    }
+  },
+  "words_per_min": 150
+}
